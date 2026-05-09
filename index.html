@@ -4,8 +4,38 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Gender Predictor</title>
+        <link
+            href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+            rel="stylesheet"
+        />
         <link rel="stylesheet" href="style.css" />
         <script src="script.js" defer></script>
     </head>
-    <body></body>
+    <body>
+        <div class="container">
+            <div class="card">
+                <h1>Gender Predictor</h1>
+                <p class="subtitle">Enter a name to predict the gender</p>
+                <div class="input-section">
+                    <input
+                        type="text"
+                        id="nameInput"
+                        placeholder="Enter a name..."
+                        autofocus
+                    />
+                    <button id="predictBtn">Predict</button>
+                </div>
+                <div class="result" id="result">
+                    <div class="result-content">
+                        <div class="gender-icon" id="genderIcon">👤</div>
+                        <div class="gender-text" id="genderText">
+                            Enter a name above
+                        </div>
+                        <div class="probability" id="probability"></div>
+                        <div class="count" id="count"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
 </html>
